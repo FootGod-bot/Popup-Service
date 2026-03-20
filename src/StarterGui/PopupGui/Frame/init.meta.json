@@ -1,8 +1,0 @@
-{
-    "className": "Frame",
-    "properties": {
-        "Size":     {"UDim2": [[0, 300], [0, 150]]},
-        "Position": {"UDim2": [[0.355, 0], [0.336, 0]]},
-        "Visible": false
-    }
-}
