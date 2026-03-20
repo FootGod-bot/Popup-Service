@@ -1,0 +1,18 @@
+local PopupService = require(game.ReplicatedStorage:WaitForChild("PopupService"))
+
+local Players = game:GetService("Players")
+
+Players.PlayerAdded:Connect(function(Player)
+	task.wait(5)
+	print(1)
+	PopupService.FireWait(Player, "Hello", "Hi", "Red", "Black")
+	task.wait(1)
+	print(2)
+	PopupService.FireWait(Player, "So you chose death...", "WHY DID YOU CLOSE ME???!!!", "Black", "Red")
+	task.wait(1)
+	print(3)
+	PopupService.FireWait(Player, "So you chose death...", "DO YOU WISH TO DIE???!!!", "Black", "Red")
+	task.wait(1)
+	print(4)
+	PopupService.Fire(Player, "So you chose death...", "Fine...", "Black", "Red")
+end)
