@@ -28,6 +28,12 @@
     "SoundService": {
       "$path": "src/SoundService"
     },
+    "Lighting": {
+      "$path": "src/Lighting"
+    },
+    "TextChatService": {
+      "$path": "src/TextChatService"
+    },
     "Teams": {
       "$path": "src/Teams"
     }

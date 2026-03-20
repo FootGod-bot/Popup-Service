@@ -5,4 +5,4 @@
 
 [tools]
 rojo = "rojo-rbx/rojo@7.6.1"
-Forge = "FootGod-bot/Forge@1.0.2"
+crucible = "footgod-bot/crucible@2.0.0"
